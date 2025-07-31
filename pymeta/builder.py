@@ -309,7 +309,7 @@ class GeneratedCodeLoader(object):
 def moduleFromGrammar(tree, className, superclass, globalsDict):
     source = writePython(tree)
     modname = "pymeta_grammar__" + className
-    filename = "/pymeta_generated_code/" + modname + ".py"
+    filename = "<generated>" + modname + ".py"
     mod = module(modname)
     mod.__dict__.update(globalsDict)
     mod.__name__ = modname
